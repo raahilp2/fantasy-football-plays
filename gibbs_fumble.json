@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-009",
+  "type": "play",
+  "official": true,
+  "description": "Jahmyr Gibbs fumbles and the defense recovers (Detroit Lions).",
+  "statistics": [
+    {
+      "stat_type": "rush",
+      "yards": 0,
+      "touchdown": 0,
+      "fumble_lost": 1,
+      "player": {
+        "id": "gibbs"
+      }
+    }
+  ]
+}

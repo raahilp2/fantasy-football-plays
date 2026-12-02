@@ -1,0 +1,16 @@
+{
+  "id": "demo-play-006",
+  "type": "play",
+  "official": true,
+  "description": "Joe Burrow throws a 40-yard touchdown pass (Cincinnati Bengals).",
+  "statistics": [
+    {
+      "stat_type": "pass",
+      "yards": 40,
+      "touchdown": 1,
+      "player": {
+        "id": "burrow"
+      }
+    }
+  ]
+}

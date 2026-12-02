@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-004",
+  "type": "play",
+  "official": true,
+  "description": "Sam Darnold completes a 35-yard touchdown pass to Jaxon Smith-Njigba (Seattle Seahawks).",
+  "statistics": [
+    {
+      "stat_type": "receive",
+      "yards": 35,
+      "reception": 1,
+      "touchdown": 1,
+      "player": {
+        "id": "jsn"
+      }
+    }
+  ]
+}

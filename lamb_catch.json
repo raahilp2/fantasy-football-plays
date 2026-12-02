@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-002",
+  "type": "play",
+  "official": true,
+  "description": "CeeDee Lamb catches a 15-yard pass (Dallas Cowboys).",
+  "statistics": [
+    {
+      "stat_type": "receive",
+      "yards": 15,
+      "reception": 1,
+      "touchdown": 0,
+      "player": {
+        "id": "lamb"
+      }
+    }
+  ]
+}

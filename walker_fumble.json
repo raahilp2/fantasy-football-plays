@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-008",
+  "type": "play",
+  "official": true,
+  "description": "Kenneth Walker III fumbles and the defense recovers (Kansas City Chiefs).",
+  "statistics": [
+    {
+      "stat_type": "rush",
+      "yards": 0,
+      "touchdown": 0,
+      "fumble_lost": 1,
+      "player": {
+        "id": "walker"
+      }
+    }
+  ]
+}

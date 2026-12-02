@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-007",
+  "type": "play",
+  "official": true,
+  "description": "Josh Allen throws an interception (Buffalo Bills).",
+  "statistics": [
+    {
+      "stat_type": "pass",
+      "yards": 0,
+      "touchdown": 0,
+      "interception": 1,
+      "player": {
+        "id": "allen"
+      }
+    }
+  ]
+}
