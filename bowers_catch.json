@@ -1,0 +1,17 @@
+{
+  "id": "demo-play-001",
+  "type": "play",
+  "official": true,
+  "description": "Brock Bowers catches a 14-yard pass (Las Vegas Raiders).",
+  "statistics": [
+    {
+      "stat_type": "receive",
+      "yards": 14,
+      "reception": 1,
+      "touchdown": 0,
+      "player": {
+        "id": "bowers"
+      }
+    }
+  ]
+}
